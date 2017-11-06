@@ -1,5 +1,3 @@
-# How to use Aston Parking ?
-
 ## Register
 
 First, you need an account. Go on the #aston-parking channel, then, type the /ap-register command. It will create your account in the application.
